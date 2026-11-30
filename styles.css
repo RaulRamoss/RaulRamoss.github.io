@@ -435,6 +435,10 @@ body {
     margin-bottom: 0.25rem;
 }
 
+.timeline-bullets + .timeline-header {
+    margin-top: 1.25rem;
+}
+
 .timeline-company {
     color: var(--accent);
     font-size: 0.825rem;
